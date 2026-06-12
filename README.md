@@ -18,5 +18,5 @@ This repository contains the synthetic drifted datasets and experimental results
 
 - results/tex2 contains the Latex tables
 - results/imgs2 contains all the figures
-- results/networks2 contains all the reference and updated structures after each drift for each method
+- results/networks2 contains all the reference and updated structures after each drift for the winners of each method, according to the ranking on Tables 4,5,6,7, and 10. The winners for the sliding update strategy are also included. 
 
