@@ -1,0 +1,32 @@
+strict digraph "" {
+	B -> A;
+	E	[fillcolor="#D2D0FF",
+		style=filled];
+	C -> E;
+	F	[fillcolor="#D2D0FF",
+		style=filled];
+	C -> F;
+	C -> J;
+	G	[fillcolor="#D2D0FF",
+		style=filled];
+	D -> G;
+	K	[fillcolor="#D2D0FF",
+		style=filled];
+	D -> K;
+	E -> A;
+	E -> H;
+	I	[fillcolor="#D2D0FF",
+		style=filled];
+	E -> I;
+	L	[fillcolor="#D2D0FF",
+		style=filled];
+	E -> L;
+	E -> M;
+	O	[fillcolor="#D2D0FF",
+		style=filled];
+	E -> O;
+	H -> D;
+	L -> B;
+	L -> K;
+	N;
+}
