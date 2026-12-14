@@ -624,17 +624,18 @@ class ResultsPlotter:
 
                 ax.set_xticks(x)
                 ax.set_xticklabels([""], rotation=45, ha="right")
-                ax.set_title(titles.get(metric, metric), fontsize=16)
-                ax.set_xlabel("Method", fontsize=14)
-                ax.set_ylabel("Configuration [%]", fontsize=14)
+                ax.set_title(titles.get(metric, metric), fontsize=18)
+                ax.set_xlabel("Method", fontsize=17)
+                ax.set_ylabel("Configuration [%]", fontsize=17)
                 ax.grid(axis="y", linestyle="-", alpha=0.3)
                 ax.set_ylim(0, 110)
-                ax.tick_params(axis="y", labelsize=12)
+                ax.tick_params(axis="y", labelsize=17)
 
-            axes[-1].legend(bbox_to_anchor=(1, 1), loc="upper left", fontsize=11)
+            axes[-1].legend(bbox_to_anchor=(1, 1), loc="upper left", fontsize=13)
             fig.suptitle(labels.get(group_name, group_name), fontsize=17)
             plt.tight_layout()
-
+            
+                
             if industrial:
                 savepath = f"{save_dir}/aingura_configs_analysis_{group_name}.pdf"
             else:
